@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Méditation guidée",
+        "description": "Choisissez les lecteurs et le moteur vocal. Les enceintes doivent pouvoir joindre l'URL interne de Home Assistant.",
+        "data": {
+          "voice_player": "Lecteur pour la voix et les bols",
+          "ambient_player": "Second lecteur pour l'ambiance (facultatif)",
+          "tts_entity": "Moteur TTS (ex. Piper, Home Assistant Cloud)",
+          "language": "Langue de la voix",
+          "ambient_volume": "Volume de l'ambiance"
+        }
+      }
+    },
+    "abort": { "already_configured": "L'intégration est déjà configurée." }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Méditation guidée",
+        "data": {
+          "voice_player": "Lecteur pour la voix et les bols",
+          "ambient_player": "Second lecteur pour l'ambiance (facultatif)",
+          "tts_entity": "Moteur TTS",
+          "language": "Langue de la voix",
+          "ambient_volume": "Volume de l'ambiance"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+start_session:
+  name: Démarrer une séance
+  description: Lance une séance guidée (les valeurs omises reprennent les choix de l'appareil).
+  fields:
+    program:
+      name: Programme
+      selector:
+        select:
+          options:
+            - { value: respiration, label: Respiration apaisante }
+            - { value: coherence, label: Cohérence cardiaque (5-5) }
+            - { value: pleine_conscience, label: Pleine conscience }
+            - { value: scan_corporel, label: Scan corporel }
+            - { value: gratitude, label: Gratitude }
+            - { value: sommeil, label: Endormissement }
+            - { value: silence, label: Silence (minuteur) }
+    duration:
+      name: Durée (minutes)
+      selector:
+        number: { min: 1, max: 120, mode: box, unit_of_measurement: min }
+    ambient:
+      name: Ambiance
+      description: Laisser vide pour reprendre le choix courant ; "" pour aucune.
+      selector:
+        select:
+          options:
+            - { value: pluie, label: Pluie }
+            - { value: ocean, label: Océan }
+            - { value: foret, label: Forêt }
+            - { value: drone, label: Bol tibétain (drone) }
+stop_session:
+  name: Arrêter la séance
+  description: Interrompt la séance en cours.
