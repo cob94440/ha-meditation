@@ -1,6 +1,6 @@
 {
     "domain":  "meditation",
-    "name":  "Méditation guidée",
+    "name":  "MÃ©ditation guidÃ©e",
     "after_dependencies":  [
                                "tts"
                            ],
@@ -19,5 +19,5 @@
 
                      ],
     "single_config_entry":  true,
-    "version":  "1.0.0"
+    "version": "1.0.1"
 }
